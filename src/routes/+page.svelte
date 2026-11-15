@@ -43,10 +43,10 @@
 				<ul class="ml-4 list-[circle]">
 					<li>MSSQL (loosely)</li>
 					<li>SQLite</li>
-					<li>Postgres (including NOTIFY)</li>
+					<li>Postgres</li>
 				</ul>
 			</li>
-			<li>Kubernetes+Docker, Azure (AKS/ACR)</li>
+			<li>Kubernetes+Docker, Azure (AKS/ACR/AAC)</li>
 			<li>Linux and GNU Coreutils/BASH</li>
 		</ul>
 	</div>
