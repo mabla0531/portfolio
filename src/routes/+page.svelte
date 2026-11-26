@@ -15,6 +15,17 @@
 	</div>
 	<div class="divider" />
 	<div>
+		<div class="text-xl">Experience:</div>
+		<ul class="list-disc">
+			<li>
+				3 YoE in convenience store payment systems architecture/optimization/modernization from
+				register peripherals to cloud ingestion via kafka
+			</li>
+			<li>2 YoE in corporate support applications frontend, realtime backend, and db</li>
+		</ul>
+	</div>
+	<div class="divider" />
+	<div>
 		<div class="text-xl">Notable skills include:</div>
 		<ul class="list-disc">
 			<li>
