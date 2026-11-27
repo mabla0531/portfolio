@@ -37,10 +37,10 @@
 						Consequently, decent understanding of the C ABI and how to run an ownership-based
 						language in a garbage-collected one
 					</li>
-					<li>Embedded (no-std)</li>
+					<li>Embedded (no-std) Rust</li>
 				</ul>
 			</li>
-			<li>Quality understanding of C#, though dated (CCR/DSS on .NET 4.7.2)</li>
+			<li>Quality understanding of C#, though dated (.NET 4.7.2, limited .NET 10)</li>
 			<li>
 				REST adherence (my POST's aren't GET's with bodies lol)
 				<ul class="ml-4 list-[circle]">
@@ -64,8 +64,8 @@
 	<div class="divider" />
 	<div>
 		<div class="text-xl">Term Dump (professional experience using):</div>
-		Rust, C#, C, C++, JS/TS, NATS, gRPC, Linux, React, Svelte, Dioxus, Tauri, SSE, WebSockets, Tokio,
-		Ratatui, optimizations e.g. avx512 + mmap, hotreloading config
+		Rust, C#, C, C++, JS/TS, NATS, gRPC, Daily-driven Linux + Docker/K8s, React, Svelte, Dioxus, Tauri,
+		SSE, WebSockets, Tokio, optimizations e.g. avx512 + mmap, hotreloading config
 	</div>
 	<div class="divider" />
 	<div class="flex flex-col gap-2">
